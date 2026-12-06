@@ -27,3 +27,8 @@ nbproject/
 **/.claude/*.local.*
 **/.claude/worktrees/
 **/.claude/*.lock
+
+# Secrets
+.env
+.env.*
+!.env.example
