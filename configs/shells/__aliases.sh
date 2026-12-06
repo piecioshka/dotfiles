@@ -132,5 +132,7 @@ alias gpu='git projects-update'
 
 ### Official GitHub CLI
 alias gpr='gh pr create --fill-first --draft'
-alias new-repo-public="gh repo new --public --push --source ."
-alias new-repo-private="gh repo new --private --push --source ."
+# github-new-repo (github-bash-scripts) also turns off Wiki and Projects, allows squash merge only
+# and deletes head branches after merge, then checks that the settings stuck.
+alias new-repo-public="github-new-repo -v public"
+alias new-repo-private="github-new-repo -v private"
